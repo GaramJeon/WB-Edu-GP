@@ -1,0 +1,477 @@
+새로운 노트
+2025.12.12 금 오전 5:14 ・ 42분 57초
+전가람
+
+
+It was amazing you know, like December in New York there's so many people surround the streets.
+So it was nice. What about your dentist things?
+
+Okay yeah it was good. I mean I actually fortunately it went very well a little bit of pain right?
+Because they didn't but I think I'm fine now I've been having antibiotics and pain killers but no swallowing or anything.
+So good
+
+oh, that's so good good to hear.
+
+So look Nogar thanks. So first thanks I was with my colleague Chauvanna and then I lost track of time but fortunately not too much.
+So look, one of the things is I really like the charts on taxes.
+So these charts are quite useful.
+I will start there because I want, I want to, I have a proposal to make to you to see if you want, if you like it.
+I'm writing a small technical note on taxation for education right H and on that note is a review of especially using direct taxation for education right?
+
+But then once I saw your charts maybe I felt that it would be nice to have kind of a global description of what is happening globally and what is happening regionally between kind of direct and indirect taxation and total taxation right
+
+a description because it's really different.
+So once I saw what did you send me high income countries high income countries basically the taxation is going flat.
+So these countries are, know, the taxation is high but it's a bit it's flattened in the past 20 years.
+But then in the rest of the countries the only thing that they have been able to increase is VAT.
+
+Yeah
+
+but the rest is very underdeveloped.
+
+Yeah it is right
+
+it's everybody, you know, it's indirect.
+So basically it's just at the end of the day the location is based on needs.
+
+So the charts that you send I know, kind of tail a nice message right now let me let me, let me, let me open them and, and tell you
+
+yes please
+
+okay so you see on the screen right
+
+yeah I can see it
+
+okay so this is high income countries now okay so well, the first thing you can kind of see is that everything kind of VAT and pat kind of collaps collapsed in, in COVID right okay then this is high income countries then direct tax okay personal income tax is a big thing, right?
+Waste property taxes property taxes is actually not much.
+It's less than one percent of GDP okay so in a way these charts are great.
+The only thing I noted is that for some of them
+
+the names were either caught or overlapping between one and the other.
+So you kind of just have a look and, and let's correct that because otherwise they're really useful graphs, right?
+So this is for high income.
+Oh hold on sorry I mean
+
+so what we see for leak okay first of all is property tax is almost zero.
+
+Yeah right almost zer.
+
+Now then these guys it is mainly in direct taxation they do but it makes sense because these are informal the markets but still given the informality they managed to have personal income tax and corporate income tax as important right?
+But more than personal income to they are charging labor more.
+
+But still the only thing growing really meaningfully is is VIETI right?
+So this is link Let me see a link
+
+okay mink is nothing is growing it's really but they have a lot of capacity to tax consumption right?
+
+How can you assume that the tax consumption is going to be high
+
+only because of the value added I mean basic consumption.
+So the corporate income taxes boom enterprises are paying less then you have corporate.
+Now the trade well volatile personal income tax is increasing actually and the property I mean these two are very low.
+
+Yeah
+
+now this is other income tax, right?
+What is other income tax?
+
+Income tax
+
+or this is all their tax where you not the green one
+
+other texts
+
+above above property tax O is just other tax.
+
+Yeah I should realize the overlapping this one again
+
+okay so the same basically the titles and, and this okay let me see for this is unique.
+
+So for you Meik, it's just hard because here it is very, everything is very clustered with each other right but still let's try not to have overlaps
+
+okay now what would be nice what would be nice is to have one set of charts only kind of on total taxation right?
+Globally let's say if we have globally total taxation as one bar but then they add of direct and indirect.
+So direct, indirect and total
+
+okay
+
+but for all regions, all countries percentage of GDP and then similar weight and then one that it is global in the same as the others basically having the composition between VAT consumption just for the globe.
+
+Yeah
+
+and then I guess based on those charts we can, we can just descri describe it.
+And then what I would do also Garrel is to check a little bit the variance right?
+Remember the variance of the, of each of the taxes I don't know if we can do the growth
+
+variants
+
+variance Yeah yeah
+
+but maybe to that table let me see because I remember you, you sent me a table which had the type of tax then you had the mean then the variance but then maybe have something else which is the growth.
+And I would say the growth between 20 and 2022.
+How does that the yearly growth of that tax whether it has been positive or negative.
+
+Now do you know how to calculate?
+Would you know how to calculate the yearly grow?
+
+No I haven't done before.
+
+Okay so I'll send you the formula.
+
+Yes please that would be helpful
+
+because I mean it's based on, it's based on
+
+but I would do the growth because you know, COVID messed everything up, right?
+So maybe it would be nice to do the growth just between between the year 2000 and 2020 because then the COVID is not a good end.
+It's proxy because what we can say is look if there are some taxes, some taxes are higher as present of GDP some taxis are more volatile of percentage of GDP and there are some of them who are growing are growing faster right?
+
+I think if we have these three components we have a lot of information to describe what's happening.
+
+Yeah
+
+and then you know, I can lead if you have me with the charts I can lead with the write up now for, so for the growth maybe let's do something simple right why don't we just do let me see again the trends
+
+last time I sent the mean variance to you through the Excel file.
+
+Yes that's fine. That's fine.
+Excel is fine because Excel is enough I think for that because let me see what I want to portray is this GI let me share the screen again I'm thinking out lou.
+So this is for upper middle income countries.
+So imagine you take the grow.
+So let's say VAT so VAT first of all, if you do the mean, right?
+Is going to be about 6 percent of GDP.
+So it's a big tax right?
+
+And then I don't know the variance we will see it how much these points are changing but then it's in an increasing trend.
+
+Yeah
+
+so the maybe what we can do is just the how much it grew between 2000 and 2020.
+So we can just take the final point I know the initial point divided by the initial point and that's the percentage growth.
+Let's make it that's easier.
+It's not the growth rate.
+Let's just have Tok, the growth of the tax which is the final mean of the original.
+So we do it or for all of them until 2020.
+So basically it's this point minus this point divided by the original point
+
+okay so we can say which ones are.
+So this one, for example, the purple one which is straight is actually decreasing.
+So trade taxes are actually decreasing
+
+right yeah
+
+maybe and other taxes are I know, property taxes may just be flat.
+I don't know maybe they're kind of the growth is zero.
+So having the level, the growth and the variance will be very, very interesting.
+And if we can have it for the world as well as by region and as well as by level of development
+
+is that clear?
+
+So let me just clarify what you mentioned.
+So you want to make a like global taxation mapping, right?
+
+Correct so let me see. So let me let me go back to your Excel if I find it that Excel you did for
+
+that was it you did it for
+
+yeah I seen a Gambia in Angola
+
+but do remember the one with the variance on the standard deviation let me see
+
+the general put put put it somewhere else.
+
+Okay here I found it the Gambia minium variant.
+So let me share my screen again.
+So this is the Gambia, right
+
+oh, I didn't show up yet. Oh I can say now
+
+okay so this is the Galma from 2000 to 2021 let's say.
+So here let me tell you that the useful statistic to me is the variance with respect to the mean.
+
+Yeah
+
+so basically the mean is going to tell you look most of the money is coming from VAT and trade, right so but then we can also do variance divided by the mean.
+If we do variance divided by the mean, then that tells me you know how much how volatile these taxes are.
+So you can say look pat, it's, it's, it's a big tax, right?
+But it's very volatile maybe excise you know, there are other ones like property they are very low but they are not volatile.
+So what you want is to know,
+
+you want to know the size.
+So the size is basically this, let's say the sum of this, the sum, this is the relative size.
+So the sum of all these is 8 percent of GDP right?
+So then this is how much this tax is of the total.
+
+So basically this and this kind of goes hopefully that adds to a 100.
+So let me see.
+
+So this is, so you're saying VAT is your biggest tax but it is also the more volatile.
+So be careful in times of shock if you finance education with Vit, you may lose a lot of money one year depending on, on the economy right that's okay.
+So it's volatility but then and let's say there are other taxes that are less volatile like corporate income tax or like personal income taxes.
+So normally direct taxes which was not direct here
+
+these ones are direct so it would be nice also.
+So do this same chart
+
+and then hopefully this will be the same right?
+Because VAP properties direct the other ones are indirect correct
+
+yeah
+
+so in a way we can see two things.
+We can see first that my assumption is that direct taxes are less volatile than indirect taxes even though they are less big right?
+But the policy in the future is to change a little bit education from financing from indirect to direct but using direct to actually cover inequities.
+And then this is the growth.
+So if we do the growth so then what we need to do here
+
+the value so basically the value, the percent of GDP in 2000 and this one is the percent of GDP in 2020 and then the growth let's say we're going to make an example.
+So this is EP in 2020 maybe it was two percent of the Lippin adding in 220 was four percent of GDP.
+So the growth,
+
+right though the growth is basically this minus this divided by this.
+
+Oh, okay
+
+sorry
+
+okay so here well here is a bad example because he basically grew 100 percent.
+So VAT is the one that is growing quicker.
+It is the biggest but also is the most volatile, right?
+And I think if we have been able to, if we're able to see this and four global by region and by level of income, right?
+Not only for the Gambia but to see it for
+
+basically first for all the world but also separating between direct and indirect.
+The same table is used that we direct and indirect.
+So we direct and indirect and then the composition, right?
+And then we do it by region and by level of development and then we can see exactly which tags are growing faster, which ones are the biggest and which ones are the highest or lower volatility.
+And that will help us in a little bit you know,
+
+turn of arm see what is happening and propose what should be happening.
+
+Yeah gota what you mentioned could I get this Excel file so that I can study more
+
+sure well, of course I mean this was just an example but what I'm going to do is I'm going to share it with you right now of course this is the Gambia, right?
+So I'm messing it up but it's okay because
+
+so I'm sending the ring to the fire
+
+thank you so much.
+
+But of course this one is for but now it's my stop because this one I'm sharing the Gambia fan that you share with me.
+But now this is the template for how it should look both for the world and for and then by region and by level of development.
+And for the other graphs, it would be nice to have just a graph of direct and indirect taxes just those two lines direct, indirect and total for the world and for the regions and for the income level
+
+and then for the ones that you did which are great just making sure the title don't overlap otherwise they're really great charts.
+
+Okay
+
+then I wanted to write to take those charts and those tables and put them in this paper that I'm writing and which if you are, okay, you may want to quator.
+It is basically direct taxation for education and skills.
+So I'm basically just saying talking about the fact that in most countries education is being financed by indirect taxes.
+And I am trying to advocate
+
+a move a little bit more a move towards a more balance between direct and indirect taxes mainly using direct taxes because it links contributions to benefits and then using indirects to fill gaps or, or to equalize gaps as buffers.
+So basically mainly financing from direct and using indirect as buffers or as a top UPS right for education.
+And then I'm using examples of countries that are using that, that I doing that but I don't have this in the world context right so I wanted to add one section
+
+but basically with the graphs that you are going to put together.
+But then if you want, you know, if you want to do some writing and I'm happy if you want to become part of this policy note.
+Oh, and then you can add or you can add and revise and things like that because I'm just kind of working on it but it would be nice to add this world perspective right
+
+yeah that would be really great opportunities for me
+
+okay so let's do it. I wouldn't mind.
+So what I'm going to do is I'm going to share this note with you have a look at it and then and then let's see if, if we can embellish it.
+So basically this is a very kind of draft zero and I would welcome your contributions, additions and so on.
+But the main contribution that you may have is basically hopefully
+
+now if you want it would be if once we do the charts and the tables, we'll talk about the message and if you can write that section sure right now the other, the other one I wanted to do and I'm not so happy with this one is this chart.
+So this chart is basically it separates since 2000 until 2022 periods of positive growth and periods of negative growth.
+
+Yea
+
+right so the financial crisis crisis kind of negative growth COVID is negative growth.
+And what we are seeing is that in periods of negative growth, education tends to be cut right but I wanted to see if maybe there is a better graph.
+So what I wanted to know since you know, art is we have basically we have data and I would like to basically see if we can do a regression between the growth
+
+of spending of educational spending as a percentage of GDP or the growth per pupil and then requested on economic growth.
+And then maybe do it and have maybe some.
+So what I want to know is if it's true that in periods of fiscal adjustment, educational spending goes down
+
+if you could forward the data sets for this graph, then I can do that.
+
+So look I had it started let me, let me give me, give me just a second and then okay but don't worry about that.
+What I'm going to do is while you work on these other charts and maybe describing these, this, the results I'm going to share with you the paper right?
+And then I'm going to add a section which is basically global taxation in the past 20 years.
+I don't know how we can baptize this section and then this section.
+
+I don't know if I mean we can put some of the graphs in the text, some of the graphs in the annex.
+I would put the global, the global charts in the text and the regional and by income in the annex but I would put the tables with the variance and the mean and the growth in the text.
+And what would you describe globally global taxation has been a stagnant maybe direct taxes or increasing I don't know I think I think what I believe is it have been a stagnant
+
+but maybe there has been an increase in direct taxes and a decrease in direct taxes.
+Right now if we do it by region, that means basically in high income countries this is happening.
+My feeling is that in high income countries everything is growing very, very, it's kind of a stagnation.
+And in low income countries and upper middle income countries, personal income tax has increased a little bit and this countries become more formal and the NVAT has been the main channel of increasing taxation.
+
+But then I would say, but beware that VAT and it's also the most volatile right?
+So that's why in times of shock you defund a lot of the things that you found will be eating.
+And then direct taxes even though they are less in terms of expenditure, they actually are less volatile.
+But that's, but let's see, let's first see the tables and then we, so if you want, let's do the tables, the charts and the tables with the variance basically the mean, the variance and the growth and we talk about it
+
+and then once we talk about it, we select what tables and what charts go into the main body and which ones go to the annex.
+And then maybe you can write that section for this paper and then we can go after these notes together.
+
+Oh, sounds great. May I ask what is the priority task for you?
+Now? So there will be, you know, the questionnaire and also,
+
+okay, I think, you know, I think I think I think we should get that out of the way so that the countries kind of start their work.
+So I would say okay so that's, yeah so I started for the most fun but not the most urgent.
+So the most urgent is hopefully still to get these countries out of the way so they can start, you know, doing their jobs which is completing the questionnaire and validating the data.
+Now for the questionnaire, I saw
+
+I saw Schiko's comments and Schiko's comments is how granular we want to go between central and local.
+And the other one is do we want to be compatible in the categories that we're using in the IMF and the categories of the survey right no the answer is yes I think we should be compatible with the categories we're using in the charts and the categories in the questionnaire so that if we have the data from the AMF,
+
+we plot it but if we don't have it, then they get it from the government right but that central, that central taxation.
+Now local taxation I, I don't know to what extent a, we can go so granular with local taxation but what I felt is that in local taxation what we need to know is how much, how much is the share of local taxation vis a vis total taxation and what and how is that system designed?
+Is it property and you know, is it property and income and what are they
+
+the local tax is used and I think that we don't have right
+
+yeah we don't have.
+
+So that's the only one. So if I were to make two changes to the survey, I would make change number one to make fully to align our charts with the categories in the survey that will be the first alignment and the other one it would be a question when we say, look, we're going to have a look first at central taxation,
+
+which is the chart on the table that we have then local taxation we're interested in two things in to know how big it is and that question is already there in terms of total taxation and then what local taxes are you using?
+I think that's as much we can get right so if it's 20 percent, let's say 20 percent is local taxation and then is raised through income taxes to farmers and property taxes right so I think that's,
+
+that's it but I don't know if we can standardize that question because different countries have different local taxes.
+
+Yeah that is what it is
+
+right so maybe it's just an open question what taxis do you use?
+What type of local taxis do you use?
+Just provide a description and which one is there and which ones are the largest sources of revenue locally?
+So maybe kind of two questions.
+One of them is okay let's say local taxes is 20 percent of I don't know what the United States so the US you say local taxes are big or maybe 30 percent of my taxes well, it's more because this country is federal so it's maybe 60 percent of my taxes right
+
+and then 80 percent of those taxes are property taxes 20 percent are other taxes are actually state income taxes.
+So the US has a state income taxes they pay to Maryland but then I pay property taxes but the main payment is property taxes.
+So it would be nice to know how these countries are doing at the local level but not at too much level of detail.
+What do you think
+
+are you saying that like every countries have their own issues and all things.
+So we would just standardize the questionnaire first and then just for the Neckpal like we can't rebite a little bit under your feedback first and then I'll share first for the Netpal.
+
+Okay so basically let me say about about this, these comments.
+So the first comment is this category is here.
+
+Yeah
+
+hopefully it should be consistent with the ones in the template in Excel right so that's one the first one we can put property V of same number, same names as indexcel.
+
+Yeah yeah
+
+now these ones we can clarify that this is only federal.
+Now she's telling 2022, 23 and 24.
+That's fine. That's great because then we can plug that which we don't have.
+So we have data until 2022 right so maybe these guys can go and collect data for 2023 or 22 I mean 23, 24 and 25 and on.
+So maybe two years right
+
+yeah two years
+
+our data is until 22.
+
+Yeah
+
+so let's collect the data that we don't have which is 23 and 24.
+So they do
+
+okay great
+
+now ah, now this one again, we should ask government tire.
+So now her issue is that most of these questions are on central taxes
+
+right yeah
+
+so we need to be explicit here any are any central or federal this is central right are any federal taxes earmarked for education?
+Right No when we do too when we go to local we can ask that same question as well.
+
+Yea yeah
+
+so this one we should specify that question B two is for actually federal Okay now when we do section 3c, which is revenue I agree I think we should have here provincial versus local right but then this one is, are any local taxes that is the same as earmarked right So in a way this is, don't we want to know what is financed within education?
+Well, no, that no because these are taxation these people won't know.
+
+Yeah
+
+so so what I would put here is are local taxes fees earmarked to finance education just to keep the same s, the same language as here?
+
+Okay yeah got
+
+no what they want to finance no I don't I don't think we want that because I mean, not for this service she may like that but I think we don't need it.
+Now section D from revenues to education budget how is the education budget determined?
+Right and then she has a good point.
+I think we need to have the federal and the local right Yeah
+
+but then I'm confused because then
+
+okay so now you have the money now the budget so the budget is going to have both.
+The budget is going to have a little bit of federal and a little bit of local right
+
+do we have the breakdowns for discussions too?
+
+There is only one budget for education right there's no two budgets.
+What there is is two sources of money one money that one source comes from federal, one source comes from local.
+
+Yeah
+
+so in a way, how is the education budget determined?
+And maybe the other question is how much of the education?
+What is the composition of the education budget?
+Federal versus local versus municipal?
+So I would just add a question like what is the composition of the education budget?
+So this is how the budget is determined.
+So it is historical formula but then what I don't know OK can this be different between local and federal?
+
+Yeah
+
+I mean my question is, should we have questioned the disentangled on first if so of the one, how much of your education?
+What is the composition of the educational budget?
+Percentage federal percentage, municipal percentage, local and then the second, how is the body determined?
+Right? But don't know if we should have three columns federal and then all those, the municipal, all those boxes and then local, all those boxes.
+So basically you can say for the federal could be formula based
+
+but for the municipal could be historical budgeting but for the local it is negotiated process
+
+right yeah
+
+so in a way what I would do is okay let me see this is so let's do it let's do it as we speak.
+So let's do D1. The one is what is then okay
+
+let me see if I can because I may have another meeting.
+Let me give me a second. Ian is my next meeting
+
+for it's already started.
+If you could make it like a blue points with another color, then I can revise it by my side.
+
+Okay so look Graham don't wait let's I, I'll go over it.
+So let me go over, over, over the comments right and then I'll put comments for you and then I'll save in a different document and send it to you.
+
+Perfect. Yes
+
+okay let's do that. And then I will also send you the draft paper I'm working on so that you kind of have a look and hopefully if you want we can go after that note.
+
+Thank you so much. Yes
+
+and that could be kind of a nice, at least kind of a concrete output of this work.
+A small note technical note that hopefully will be published
+
+sounds perfect. Thank you so much.
+
+So I'll send you some emails.
+
+Okay have a great day. Okay.
+
+
+clovanote.naver.com

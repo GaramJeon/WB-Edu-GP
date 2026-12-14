@@ -1,0 +1,282 @@
+1. 인트로·맥락 설명 (Opening Context)
+
+“Thank you very much for joining today.
+As mentioned before, our team is preparing the Global Report on Education Finance. One of the main objectives is to understand not only how much countries spend on education, but also how they finance it, especially through taxation.
+
+Liberia is one of the six countries we’re working with.
+We know your schedules are very busy, so our goal today is simply to walk through the two templates — the Education Finance Taxation Survey and the Revenue Template — so we can understand what information is available and what requires follow-up with your country economist or the revenue authority.”
+
+2. Education Finance Taxation Survey 
+(1) Central Taxation Section
+
+
+“Let me start with the first part: Central Taxation.
+
+The purpose of this section is to understand the legal framework and the actual practice of how tax revenues flow into education in Liberia.
+
+This section asks two main questions:
+
+Is there any regulatory Act or legal document that formally defines how education is funded?
+– For example: an Education Act, a Public Finance Act, a Budget Law, or specific tax legislation.
+– If ‘No’, that is completely fine — many countries don’t have one.
+
+For each type of central tax, we ask whether it is used to finance education directly or indirectly.
+The taxes listed are:
+• Personal income tax
+• Corporate income tax
+• Property/wealth taxes
+• Payroll taxes
+• Indirect taxes (VAT, sales tax, excise, customs)
+• Other non-tax revenues (such as royalties or SOE revenues)
+• CSR/non-tax contributions by private companies
+
+For each tax type, we ask:
+
+Is it used to finance education?
+
+If yes, which level of education does it support?
+
+And is the allocation earmarked or not?
+
+If not earmarked, it would help us to know the process:
+
+Does everything go into a consolidated fund?
+
+Does MOF allocate through the normal budget process?
+
+Is there any formula, guideline, or simply annual negotiation?
+
+We fully understand that Liberia may not have earmarked taxes, and that is perfectly okay. Even a simple ‘no earmarking — everything goes to the general budget’ is extremely valuable for us.”
+
+(2) Tax Benefits / Exemptions Section
+
+
+“The next section covers tax benefits or exemptions related to education.
+
+Here we want to identify whether Liberia provides any incentives or tax relief that could reduce the tax base or support education-related activities.
+
+Examples include:
+
+tax credits or deductions for tuition fees or student loan interest
+
+tax deductions for companies that invest in training or education
+
+tax-exempt status for institutions such as universities, faith-based schools, or research centers
+
+tax-exempt bonds for education infrastructure
+
+or any other incentives that indirectly support education
+
+For each benefit, we ask:
+• Is it available?
+• Which level(s) of education does it apply to?
+• And if possible, some details — for example:
+– How widely it is used?
+– Number of beneficiaries?
+– Volume of tax expenditures?
+
+Again, many countries have zero formal exemptions.
+That is not a problem — this section helps us assess whether there is potential for such instruments.”
+
+(3) Decentralized Taxation Section
+
+
+“The third section is about decentralized or subnational taxation.
+
+We understand that Liberia may be relatively centralized, but we still ask about:
+
+municipal or county property taxes
+
+local sales taxes or levies
+
+any type of local fee or charge that could support education
+
+For each subnational tax, we check:
+
+Does it exist?
+
+Is it used to finance education?
+
+Is it earmarked?
+
+If not earmarked, how are decisions made at the local level?
+
+If Liberia does not have subnational taxation, that is perfectly fine — just confirming that also helps us calibrate the comparative analysis.”
+
+(4) Public Education Budget Composition (By Level)
+
+
+“The last section of the survey asks about the composition of education budgets by level — Pre-primary, Primary/Secondary, TVET, and Higher Education.
+
+Specifically, we ask:
+‘What percentage of the budget comes from each tax type?’
+
+We fully understand that this detailed breakdown may not be available in Liberia.
+This section is included because some countries have partial information.
+For Liberia, if the data is not available, we will fill in what we can using Education Finance Watch and other sources and simply ask you to verify if the numbers look reasonable.
+
+So again, do not worry if this cannot be completed — even indicating “data not available” is useful.”
+
+
+🔵 Revenue Template (Intro to Excel)
+
+Now let me share the Revenue Template Excel with you.
+There are three sheets, and each sheet collects a different type of information on how revenues and expenditures flow into education in Liberia.
+
+You do not need to complete everything immediately —
+our team will prepopulate the parts we can (especially national tax data and spending).
+
+We mainly need your guidance on what information is available and which sources or colleagues we should follow up with.”
+
+🟧 📍 SHEET 1 — ‘Revenue Sources and Total Revenue Collections by Government Level & Tax Type’
+
+(너가 화면에 Sheet 1 띄우면서)
+
+“This first sheet gives us a full picture of all revenue sources in Liberia, broken down by:
+
+the type of tax
+
+the level of government (national, provincial/regional, municipal/local)
+
+and revenue amounts for the last five fiscal years.
+
+
+This sheet is structured in two big groups:
+
+1) Traditional revenues
+
+(property/wealth, income, consumption taxes)
+
+2) Alternative revenues
+
+(natural resources, international trade, fees, philanthropy)
+
+🔹 A. ‘Yes/No’ Column
+
+“For each tax category — for example national income tax, or regional property tax — we first ask whether that tax exists.
+So you simply mark ‘Yes’ or ‘No’ depending on whether the government collects it.”
+
+🔹 B. Revenue Collections (FY2025–FY2021)
+
+“Then we ask for the total amount collected from that tax category over the last five years.
+
+
+For example:
+
+How much did Liberia collect from national income tax in FY2023?
+
+Does Liberia collect municipal fees, and if so, how much in FY2022?
+
+This part helps us understand how big each revenue stream is in practice.
+
+If Liberia does not collect taxes at the provincial or municipal level,
+it is completely fine to mark those rows as ‘No’ — that already tells us how your system operates.”
+
+
+🔹 C. Purpose of This Sheet
+
+“The aim of this sheet is to map Liberia’s entire revenue landscape, across all levels of government. Later, we connect this to education financing to see:
+
+which revenues could realistically support education
+
+which revenues are underutilized
+
+and which revenue sources have potential for reform
+
+Again, even if many cells are empty, that is fine — we will prepopulate what we can from the IMF and other databases.”
+
+
+🟩 📍 SHEET 2 — ‘Expenditures of Tax Revenues on Education Programs and Services’
+
+
+“This second sheet focuses on how tax revenues are actually spent on education, across different levels of education and government.
+
+The structure is simple:
+Rows show the level of government, and underneath each level we list the levels of education:
+
+Pre-primary
+
+Primary
+
+Secondary
+
+Tertiary
+
+And columns show five fiscal years from FY2025 to FY2021.”
+
+🔹 A. National/Central
+
+“Here we ask:
+For the national government,
+how much tax-derived funding went to:
+
+pre-primary
+
+primary
+
+secondary
+
+tertiary education
+for each year?
+
+Many countries don’t have this exact breakdown — so even if you can only provide indicative numbers or confirm existing global data, that is extremely helpful.”
+
+🔹 B. Provincial/Regional & Municipal/Local
+
+“These rows ask the same questions but for subnational levels.
+
+We understand Liberia may not allocate education financing through provincial or municipal governments.
+If so, it is totally okay to indicate that these rows are ‘not applicable’ or ‘zero’.
+
+This sheet simply helps us understand the flow of tax revenues into education, by level and by year.”
+
+🔹 C. Purpose of This Sheet
+
+“This sheet ultimately allows us to connect revenue sources (Sheet 1) to education spending (Sheet 2).
+It helps us estimate:
+
+how much of Liberia’s education funding is tax-based,
+
+how spending is distributed across levels of education,
+
+and how stable the financing is over time.”
+
+🟦 📍 SHEET 3 — ‘Local School Agency Finance Table’
+
+
+
+“This third sheet is more administrative and captures finance information at the school-agency level, but only if Liberia has such structures.
+
+
+This sheet helps us understand whether Liberia has any:
+
+- school districts,
+
+- local school boards,
+
+- education agencies, or municipalities that directly manage school funding.”
+
+🔹 A. If Liberia does NOT have school agencies
+
+“That is completely fine.
+Many countries do not have school district–level agencies.
+
+In that case, simply telling us there are no such units is enough.”
+
+🔹 B. If Liberia DOES have school agencies
+
+“We ask:
+
+how much revenue is generated locally,
+
+how much money is transferred from the national budget,
+
+and what the total resources are at agency/school level.”
+
+🔹 C. Purpose of This Sheet
+
+“This sheet helps us identify whether Liberia’s education system has
+a decentralized school finance structure, similar to the U.S. or Brazil.
+
+But again:
+If Liberia does not have this structure, marking the sheet as ‘not applicable’ is totally acceptable.”

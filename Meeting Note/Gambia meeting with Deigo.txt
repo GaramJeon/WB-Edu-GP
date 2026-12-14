@@ -1,0 +1,331 @@
+﻿새로운 노트
+2025.11.19 수 오전 3:59 ・ 29분 2초
+전가람
+
+
+I'm good
+
+yes can you see me now?
+
+Yes I can see you now. Good good good good so how are you doing looking very elegant today?
+
+Thank you. Actually during the weekend I try my best to understand the current work with yours.
+So hopefully I got your sense and I just send the, the Excel file two Excel files for the 6 countries is one for availability of the data sets.
+And lastly, today I saw the schedule that Huan sent me that we are going to have a meeting with the Gambia.
+So I make a draft for which data is here in which is missing.
+So we can see on that three file what I've seen just now.
+
+Okay so Carl, look, do you want?
+I mean I'm looking at them right now.
+All right so quite let me let me just open them together.
+So let me share my screen.
+So first of all, thank you very much.
+I wanted to meet with you before meeting with Guan and the team so that we are in the same page right and I'm glad that you read them.
+They work right so basically what we're trying to do
+
+in the first volume of the work we estimated some, some gaps for a basic education program and for a quality education program.
+And now we're going to try to see how we can close those gaps in these 6 countries.
+So let me share my screen.
+Do you see my screen now?
+
+Yes I can
+
+okay so this is your email right so let me open the file.
+Now what I'm seeing is that basically here is the list of 6 countries and here is the, basically the, the dayn taxation right Okay what I would recommend is to use IMF just because he's the most recent.
+I mean we're not going to get all their data right Yeah but I think it would be nice too to get more recent data starting in 2000 to 2022.
+Yah so maybe so maybe what would be nice to do now
+
+GARM is based on that data very, maybe go over the 6 countries and plot and plot it in time basically in a total taxation O, tax revenues as a percentage of GDP and hopefully how that evolves in time.
+And then maybe we can make some lines as well decomposition, right maybe direct and indirect access right and maybe one graph only for direct and one graph only for indirect something like that.
+And then we see how,
+
+how this kind of how overall taxation is evolving but as also how direct taxation and indirect taxation is evolving.
+And we can use the same classification in the survey right?
+If I think that classification is consistent with that with the classification of higher Mat.
+So that's great. So I think that's a great thing.
+Maybe we can do it as a milestone for
+
+for next week. Actually do you want to meet weekly?
+I mean should we meet like every Tuesday at this time?
+Would that work for you kind of a catchup?
+
+Yeah sure Tuesday this time is perfect timing for me
+
+okay okay so we can meet I mean and if you, we can always I'll send you a team's link.
+But if you want to come by just because you want the social hero, you will get to know the team or just come.
+
+Sure okay
+
+but however it is best for you now this is, this is the second, the second five right?
+And basically IMF has now this is by basically due to the template right?
+Okay so basically if we use so my feeling is that we should use IMA as the primary MM right?
+And then to fill the gaps, right?
+Maybe we should use global taxation as the secondary because global taxation will have information on natural resources and
+
+right yes
+
+so maybe we can talk to country teams to see if they can help us update.
+I mean that data on property taxes on natural resources.
+
+I have a very quick question.
+So Jemma mentioned that our unit are using the data from usually like IMAF but the second wise they are using global taxation what you just mentioned.
+So when we fill out the survey that you shared with me for examples like for any missing text categories in IMF, the WRLD, should I just cross check with the global taxations or just you know, like leap them blank for now after the meeting
+
+I would say for the survey let's try it first with the IMF world for the latest available year 2022.
+But if you don't have, then we go into the global taxation for year 2017 right
+
+yeah are we going to proceed with that way?
+
+Yeah I think so I think that's a good that's
+
+perfect. Yes that was my question actually
+
+okay good now at least for the total I mean
+
+I mean it would be nice just for the total taxation as percentage of EP just to get up just to make sure all these variables are the same just work a total and try to use the three of them, right?
+Just to see if we get the same numbers but just for the very aggregate as presented GDP.
+So this is the series. So from the IMF so this is from 2000 to 2.
+
+This is the serious for global taxation going to be kind of from the 70s up to 2018 and this is OECD just to compare that all these two are giving the same messages.
+I think that would be a nice idea.
+And then we say look based on the interavailability we are going to focus on what happened since 2020.
+So we work with the IMF but if there's any missing data from the IMF, we're going to complement with the latest of a, your year for our Nobel taxation.
+
+This is nice okay so this is the second.
+Oh sorry sorry I added I wanted to close the file and I closed the screen.
+Hell okay so this is the second fast this is good news and then this is the third.
+
+Yeah I just wanted to help you
+
+as for today's meeting right yeah
+
+okay so for today's meeting, this is what we got.
+
+Is it helpful for you?
+
+Now this is actually quite helpful.
+So we can at least say look, we because what would be nice maybe Garam is to do one kind of template per country.
+
+Bright Yeah
+
+and the template per country maybe we can start with the yet and do the rest would have some of the items of the first survey.
+Remember the first survey that had all this F financing that you know, when we deleted it so that we don't overwhelm the, you know, our colleagues.
+But I think it would be nice too
+
+to collect that data and then either OSS or German I can introduce you to them have that data available.
+So it'll be a matter of doing the template and then they will give you the data back.
+For example, I did a template for we're doing efficiency papers, right?
+And in the efficiency papers I have this template by country.
+
+Yeah
+
+so the template has information marker information, right it has education information.
+Now in your case, it may have also tax information.
+So maybe once maybe what I can do is I can give you this template as a way to start but then we will add one whole section on, on taxes right?
+I mean we have one template for every country with the macro with some macro variables with education sector variables.
+So these macro variables, JEMA has them,
+
+the educational variables, OSTS has them and then you will have the taxation
+
+okay
+
+but maybe I will share with you this template and the idea would be to have it for I don't know for consistency what years do we want to use?
+I put here 2010, 2020 but I'm not sure if for our study we should do 200, 2010, 20 and 22,
+
+2010 to 2022
+
+or just 2000 just 2000 to 2020.
+What do you think?
+
+Maybe for the big spectrums maybe we can start from 2000
+
+yeah because we have the data from 2000 right?
+So I'm going to send you an email now and I'm going to copy them the template and I would say we're going to do 2000, 2020 and then 2022nd which is our last available year right yeah
+
+country explore every country and then what we add is the taxation thing and that's going to be kind of our,
+
+a snapshot of data for every country.
+This is template. It would be great maybe if in addition to the charts that we talked about which is the trends and the composition of the taxes we can also have this tables, these templates filled up.
+So this is the template you sent it to you and then I'm going to send you them the basically for the microvariables would be German and for the educational variables it will be all S.
+
+So I'm gonna do the taxation variables
+
+correct but it would be great if you can if you can just reach out to Jam and Toes and guys, can you help me fill out this table?
+
+Okay yeah
+
+and you can copy me with you
+
+for these countries or I could you please based on the data sets you have help me fill it out.
+
+Sure okay
+
+my recommendation now is first to do the whole template including in taxi you fill up your part and then you send the rest to them.
+
+Okay yeah got it
+
+okay so here you go. Awesome.
+So this is good. Is this a topic you like?
+
+Yeah I love
+
+to talk about later today with the country team is something that is the date that doesn't say which is how and what of those taxes they used to finance education right my feeling is that most of the times are going to be indirect taxes
+
+right yeah in direct,
+
+we have to confirm because sometimes they have very direct taxes but my feeling is that there's going to be indirect taxes and then they are there.
+
+I think the meeting should be about looking over the templates, right?
+And then trying to see if they can fill out the template especially I mean the template using, using you know, which knows to the, you know, to their counterparts and also local taxes.
+I don't think these data sets have local taxes, right?
+These data sets are central revenues.
+So what, where we want them to to, I mean the greatest value added is
+
+if they can get us some ideas of local taxes.
+And then how are these taxes used for education if it's mainly direct taxes or indirect taxes now the other question I was going to, yeah so I think now the other one was there the PFRS remember Garrin so some of these countries have PFRS and it would be nice too to, to know it's a little bit of a narrative on the revenues.
+I mean it basically if it will confirm what you have there in the data set.
+
+But sometimes you get some other revenues that are not there.
+For example, if you go if you do a country like Nigeria, a picture of the revenues is from oil sale, you know, from selling oil in the international markets and that sometimes it is not reflected in the tax database.
+
+Yeah so I saw that thing, the documents why you sent me at the first date and I studied actually.
+So I think I got the sense.
+
+Any question or do we have a plan
+
+I'm just wanted to get any feedback that did I got your like
+
+I prepare three things for this times at, for the very beginning meetings in
+
+no very, actually very nicely prepared Garam I think what you prepared was really because we hadn't agreed at this point.
+All I was looking for was for you to get familiar with the documents.
+So now that you prepare these things, it's very useful and we can show that maybe to country teams.
+So that tells me that you understood the task and I would say for next week maybe we can agree on trying to complete the templates and the charts for each of the countries.
+
+Okay yeah
+
+hopefully the charts will be total taxation as percent of GDP just hopefully using all databases and then for as long as we can and then using only the IMF and trying to see the composition.
+So breaking the total taxation into the different taxes right now I wanted also you too to look at there's a nice OECD report that I'm going to share with you that has really nice charts on taxation right?
+And maybe you may want to get some inspiration from that report as we prepare the charts.
+Let me in
+
+now oly this report is on social taxation for social protection.
+The advantage is that taxation for social protection I mean normally it's taxed through direct taxes, right?
+Because it's health, you say unemployment insurance and so on.
+So they did a little bit of an assessment of that.
+Now our paper is going to be similar but it's going to be looking at education.
+But I wanted you to look at this paper because he's somehow related to what we're going to do.
+
+The only difference is that our paper will measure the gaps and then we will propose very granular how to close the gaps for these 6 countries.
+Now the OECD report is more global all right but I think in any case it would be nice for you to look at it.
+So let me I'm going to attach it here.
+
+Okay so this is, this is the report, right it's OECD and basically they have a nice set of charts especially yeah so like here right so for example, they say this is actually from up to 201 to the are saying a little bit how much they had let's say a tax to, to UDP and then tax as percentage of revenue but by tax level like sales taxes, income taxes.
+So maybe I don't also have a look at this because maybe I would wait to present some of them.
+
+So in a way, if we want to put things in perspective, we can size this B, this report and we can get inspiration from some of the charts.
+So let me share it with you
+
+for the graph designs using with the art I think that is art in your units.
+Does only Jemma is going to make the chart or do I also work with her?
+
+I mean for the charts I mean for now I mean, would you know how to make the charts in art?
+Yeah so try to make them it's okay it's okay.
+If we need to replicate them or standardize them, we do that later.
+
+Okay just actually one of my concern was, you know, like every, like staff in here they do different commands so it looks a little bit of difference so I don't want it to make a mess.
+That's why I'm asking you.
+
+No, no, don't worry about that because in a way what happens is dead.
+For every paper we have a different set of charts but at the end, the ones that are going to the report we actually repeat all of them with the, with the same designer.
+So we will worry about that later.
+
+Okay that's good. And one more question from my side is I accepted the several meetings which Huan sent me that's going to be the 6 countries I think is there any role for me or do I just make a take notes for the meeting and send it to you?
+Anyone after the meeting is that all or do I have anything else to do?
+
+Important because first we're going to get to know the teams and second, we're going to agree on basically how to compete the templates as much as possible.
+So so the idea would be to, after this meeting to have a plan to follow up.
+So basically you're role the role today is to get to know each other and then after that basically working with Juan and those cultry teams to follow up the collection of the Dink.
+But for today, let's, let's, I mean, let's see
+
+I mean, let's, let's see how it goes.
+Because depending on what we learned here, we're going to do the rest of the 6th.
+But the idea is just to kick off the process of filling out the questionnaire and then hopefully you can work with them and dodge them a little bit because they are busy or maybe some of the things you can you can work with their country things as well.
+There are some things that you can get but there are something that you cannot.
+
+There is something that only they will be able to get on the ground but maybe you can in a way the idea is too to have the contact with those people in the ground to be able to remind them and to nodge so that we can fill out the questionnaire as soon as possible.
+
+Okay
+
+but you don't have to prepare minutes.
+I don't think I want to lose your time on that.
+It's better that you maybe read the OECD report, have a look at it and then I'm and then maybe started doing the charts on the templates.
+
+Sure okay got it
+
+and good so let's play it by year now in his emails, one sent both templates, right?
+The Excel templates are the Serpic correct okay so let's so my feeling is that today we are going to talk about those templates and then we are going to coordinate with them how to collect, how to better collect the data and then we take it from them.
+So maybe maybe Garron, maybe one of the things might be a good idea to do.
+
+It's just to take one notes of the agreements and then we send an email with the agreements with the next steps.
+Okay so high team we met the next steps are ex person does this Why person does that by this date?
+So we document the agreements on the next steps.
+Yeah that would be a good idea just to summarize if we agree on something, we summarize the agreement on the next step and we put a deadline
+
+okay the copy to the country's economic threat
+
+exactly so we will basically give it address to the people who participated in the meeting today.
+
+Okay perfect
+
+we participate okay you also so this is great.
+
+Thanks so much. It was so interesting to read all of the document actually during the weekends I used my whole times for the weekends for reading that document but it was so interesting and that was perfectly matched with my interests actually.
+So it was really nice timing.
+
+Okay now that's good Garman and I'm really happy that you want to learn more about education and, and also I guess you will learn a lot about the dynamics with the country thing right so and then let's see where this takes us.
+And thanks a lot. Thanks a lot for the help.
+And if you have any questions, don't hesitate to get back to.
+
+Okay thanks so much.
+
+And then I will actually try to put this meeting repeatedly.
+So I'm going to invite you for you know
+
+sounds good. Yeah sounds good.
+
+So I'm going to make it recurrent and I'm going to make it recurrent.
+Let's do it for now every week until it's finishing in January or so.
+
+Which date are you going to take a holiday?
+I heard that the end of the November in December is holiday for
+
+yes yes yes yes so there is so next week I think there's holidays 27 and 28th
+
+right Yeah
+
+and I think I'm taking holidays from, I would say these two weeks from the 22nd to the second.
+
+Ah okay
+
+sure okay got it I think I'm going to go back to Korea for bringing my winter clothes and meeting with my family as well.
+
+Oh nice nice please how do you plan to?
+
+I think I'm going to stay maybe two weeks or three weeks.
+
+Okay no problem. So if you, if you, if maybe you're still there by the time we talk then we can talk about it to reschedule the meeting to a time that is more convenient for you.
+So it was going to be like two AM
+
+yes I will let you know like,
+
+thanks so much for your support.
+
+Okay so I, so I, I'll talk to you soon I mean at four o'clock for the meeting with the Gambi
+
+Okay see you soon.
+
+Okay thank you.
+
+
+clovanote.naver.com
